@@ -1,0 +1,190 @@
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /opt/commitkin/wheels/iniconfig-2.3.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 1))
+Processing /opt/commitkin/wheels/packaging-26.3-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 2))
+Processing /opt/commitkin/wheels/pluggy-1.7.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 3))
+Processing /opt/commitkin/wheels/pygments-2.21.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 4))
+Processing /opt/commitkin/wheels/pytest-9.0.2-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 5))
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.3 pluggy-1.7.0 pygments-2.21.0 pytest-9.0.2
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /tmp/tmpec9j22n3/packaging-26.3-py3-none-any.whl
+Installing collected packages: packaging
+  Attempting uninstall: packaging
+    Found existing installation: packaging 26.3
+    Uninstalling packaging-26.3:
+      Successfully uninstalled packaging-26.3
+Successfully installed packaging-26.3
+No broken requirements found.
+COMMITKIN_PACKAGE {"installed": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c", "artifact": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c", "dependencies": "415935be9b7da7d04dce31e871a3c66a199a4c21dbeaab41563137c1e6f987f8"}
+COMMITKIN_TEST_START
+============================= test session starts ==============================
+platform linux -- Python 3.14.2, pytest-9.0.2, pluggy-1.7.0 -- /tmp/commitkin-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /work/app
+collecting ... collected 4 items
+
+tests/test_parsing_files.py::test_setup_cfg_parse FAILED                 [ 25%]
+tests/test_parsing_files.py::test_pyproject_toml_parse FAILED            [ 50%]
+tests/test_parsing_files.py::test_pyproject_toml_parse_dependencies_groups PASSED [ 75%]
+tests/test_parsing_files.py::test_parse_single_requirement PASSED        [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_setup_cfg_parse _____________________________
+
+data_dir = PosixPath('/work/app/tests/data')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7ffffd3bf6f0>
+
+    def test_setup_cfg_parse(data_dir: Path, monkeypatch: pytest.MonkeyPatch):
+        monkeypatch.setattr("sys.platform", "linux")
+        setup_file = data_dir / "setup.cfg"
+    
+        constrains = {
+            "pytest": "7.0.0",
+            "pytest-cov": "2.5",
+            "scipy": "1.2.0",
+        }
+    
+        assert parse_setup_cfg(
+            setup_file, python_version="3.7", python_full_version="3.7.1", extras=("tests",)
+        ) == {
+            "numpy": "1.16.0",
+            **constrains,
+        }
+        assert parse_setup_cfg(
+            setup_file, python_version="3.8", python_full_version="3.8.3", extras=("tests",)
+        ) == {
+            "numpy": "1.18.0",
+            **constrains,
+        }
+        monkeypatch.setattr("sys.platform", "win32")
+>       assert parse_setup_cfg(
+            setup_file, python_version="3.8", python_full_version="3.8.3", extras=("tests",)
+        ) == {
+            "numpy": "1.18.0",
+            "pandas": "0.25.0",
+            **constrains,
+        }
+E       AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+E         
+E         Common items:
+E         {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+E         Right contains 1 more item:
+E         {'pandas': '0.25.0'}
+E         
+E         Full diff:
+E           {
+E               'numpy': '1.18.0',
+E         -     'pandas': '0.25.0',
+E               'pytest': '7.0.0',
+E               'pytest-cov': '2.5',
+E               'scipy': '1.2.0',
+E           }
+
+tests/test_parsing_files.py:40: AssertionError
+__________________________ test_pyproject_toml_parse ___________________________
+
+data_dir = PosixPath('/work/app/tests/data')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7ffffd3bf5c0>
+
+    def test_pyproject_toml_parse(data_dir: Path, monkeypatch: pytest.MonkeyPatch):
+        monkeypatch.setattr("sys.platform", "linux")
+        pyproject_file = data_dir / "pyproject.toml"
+    
+        constrains = {
+            "pytest": "7.0.0",
+            "pytest-cov": "2.5",
+            "scipy": "1.2.0",
+        }
+    
+        assert parse_pyproject_toml(
+            pyproject_file,
+            python_version="3.7",
+            python_full_version="3.7.1",
+            extras=("tests",),
+        ) == {
+            "numpy": "1.16.0",
+            **constrains,
+        }
+        assert parse_pyproject_toml(
+            pyproject_file,
+            python_version="3.8",
+            python_full_version="3.8.3",
+            extras=("tests",),
+        ) == {
+            "numpy": "1.18.0",
+            **constrains,
+        }
+        monkeypatch.setattr("sys.platform", "win32")
+>       assert parse_pyproject_toml(
+            pyproject_file,
+            python_version="3.8",
+            python_full_version="3.8.3",
+            extras=("tests",),
+        ) == {
+            "numpy": "1.18.0",
+            "pandas": "0.25.0",
+            **constrains,
+        }
+E       AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+E         
+E         Common items:
+E         {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+E         Right contains 1 more item:
+E         {'pandas': '0.25.0'}
+E         
+E         Full diff:
+E           {
+E               'numpy': '1.18.0',
+E         -     'pandas': '0.25.0',
+E               'pytest': '7.0.0',
+E               'pytest-cov': '2.5',
+E               'scipy': '1.2.0',
+E           }
+
+tests/test_parsing_files.py:78: AssertionError
+packaging 26.3 wheel sha256=d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/__init__.py sha256=6e758cdd0028b2cad74c739b9adc9c9f06f054932306280b878bfe59d39219b5
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/requirements.py sha256=459476eb2107fe30e6b1310051a5bdb44c7d3b7f78e0e87bada268282cba62f5
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/markers.py sha256=6cbe860d35d98d2b599e7f0ec73feab124e015711b30be9045e678c92940d9cc
+/work/app/tox_min_req/_parse_dependencies.py sha256=014d0f272160b78d338deaa963347854f111249d7586af3d7b65b2df6fb93720
+parser.Requirement is packaging.requirements.Requirement: True
+packaging.requirements.Marker is packaging.markers.Marker: True
+Other loaded packaging modules: []
+Entry-point plugins: []
+tests/test_parsing_files.py sha256=e3c106d2735b914a725638858be0201e6323e57fdeabb30ea4142ebd93e08cac
+tests/data/setup.cfg sha256=bbd09323704004f7c927c40c242662e2119b9cb8f3c720881c5dbd0a3c6c6e94
+tests/data/pyproject.toml sha256=c706394887c06e5d48795317b07fca176a815403e33e4be00d66b66df0a3bacd
+=========================== short test summary info ============================
+FAILED tests/test_parsing_files.py::test_setup_cfg_parse - AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+  
+  Common items:
+  {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+  Right contains 1 more item:
+  {'pandas': '0.25.0'}
+  
+  Full diff:
+    {
+        'numpy': '1.18.0',
+  -     'pandas': '0.25.0',
+        'pytest': '7.0.0',
+        'pytest-cov': '2.5',
+        'scipy': '1.2.0',
+    }
+FAILED tests/test_parsing_files.py::test_pyproject_toml_parse - AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+  
+  Common items:
+  {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+  Right contains 1 more item:
+  {'pandas': '0.25.0'}
+  
+  Full diff:
+    {
+        'numpy': '1.18.0',
+  -     'pandas': '0.25.0',
+        'pytest': '7.0.0',
+        'pytest-cov': '2.5',
+        'scipy': '1.2.0',
+    }
+========================= 2 failed, 2 passed in 0.07s ==========================
+COMMITKIN_RESULTS {"passed": 2, "failures": ["tests/test_parsing_files.py::test_setup_cfg_parse call AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}\n  \n  Common items:\n  {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}\n  Right contains 1 more item:\n  {'pandas': '0.25.0'}\n  \n  Full diff:\n    {\n        'numpy': '1.18.0',\n  -     'pandas': '0.25.0',\n        'pytest': '7.0.0',\n        'pytest-cov': '2.5',\n        'scipy': '1.2.0',\n    }", "tests/test_parsing_files.py::test_pyproject_toml_parse call AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}\n  \n  Common items:\n  {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}\n  Right contains 1 more item:\n  {'pandas': '0.25.0'}\n  \n  Full diff:\n    {\n        'numpy': '1.18.0',\n  -     'pandas': '0.25.0',\n        'pytest': '7.0.0',\n        'pytest-cov': '2.5',\n        'scipy': '1.2.0',\n    }"]}

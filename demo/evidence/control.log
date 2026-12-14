@@ -1,0 +1,47 @@
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /opt/commitkin/wheels/iniconfig-2.3.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 1))
+Processing /opt/commitkin/wheels/packaging-26.3-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 2))
+Processing /opt/commitkin/wheels/pluggy-1.7.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 3))
+Processing /opt/commitkin/wheels/pygments-2.21.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 4))
+Processing /opt/commitkin/wheels/pytest-9.0.2-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 5))
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.3 pluggy-1.7.0 pygments-2.21.0 pytest-9.0.2
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /tmp/tmp1kml2mf9/packaging-26.3.dev0-py3-none-any.whl
+Installing collected packages: packaging
+  Attempting uninstall: packaging
+    Found existing installation: packaging 26.3
+    Uninstalling packaging-26.3:
+      Successfully uninstalled packaging-26.3
+Successfully installed packaging-26.3.dev0
+No broken requirements found.
+COMMITKIN_PACKAGE {"installed": "a98b7e89afb56740c2c13e0b57f1f0f8a8e424638962505e6f6028d38f03617e", "artifact": "a98b7e89afb56740c2c13e0b57f1f0f8a8e424638962505e6f6028d38f03617e", "dependencies": "415935be9b7da7d04dce31e871a3c66a199a4c21dbeaab41563137c1e6f987f8"}
+COMMITKIN_TEST_START
+============================= test session starts ==============================
+platform linux -- Python 3.14.2, pytest-9.0.2, pluggy-1.7.0 -- /tmp/commitkin-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /work/app
+collecting ... collected 6 items
+
+tests/test_parsing_files.py::test_setup_cfg_parse PASSED                 [ 16%]
+tests/test_parsing_files.py::test_setup_cfg_parse_win32 PASSED           [ 33%]
+tests/test_parsing_files.py::test_pyproject_toml_parse PASSED            [ 50%]
+tests/test_parsing_files.py::test_pyproject_toml_parse_win32 PASSED      [ 66%]
+tests/test_parsing_files.py::test_pyproject_toml_parse_dependencies_groups PASSED [ 83%]
+tests/test_parsing_files.py::test_parse_single_requirement PASSED        [100%]
+
+packaging 26.3.dev0 wheel sha256=a98b7e89afb56740c2c13e0b57f1f0f8a8e424638962505e6f6028d38f03617e
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/__init__.py sha256=bf01887ad0f4a9fa9e3b9cd4601dc40a7b2970b5c808cde59e64c4aa1e797c91
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/requirements.py sha256=f75a381fab100e3ebd136bc90f04bae74d567746713bedf598c64e28e4346512
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/markers.py sha256=9056d5d4882a3ba14a7624ba64c3a33aadb00c563dce4d15343dc229fbef5f8a
+/work/app/tox_min_req/_parse_dependencies.py sha256=014d0f272160b78d338deaa963347854f111249d7586af3d7b65b2df6fb93720
+parser.Requirement is packaging.requirements.Requirement: True
+packaging.requirements.Marker is packaging.markers.Marker: True
+Other loaded packaging modules: []
+Entry-point plugins: []
+tests/test_parsing_files.py sha256=198f4fc7912d4cacf4c0bf066114bb72c6a895c3b03772e8f4f5245608a0272e
+tests/data/setup.cfg sha256=bbd09323704004f7c927c40c242662e2119b9cb8f3c720881c5dbd0a3c6c6e94
+tests/data/pyproject.toml sha256=c706394887c06e5d48795317b07fca176a815403e33e4be00d66b66df0a3bacd
+============================== 6 passed in 0.05s ===============================
+COMMITKIN_RESULTS {"passed": 6, "failures": []}

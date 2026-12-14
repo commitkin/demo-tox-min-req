@@ -1,0 +1,515 @@
+Digest: sha256:e1869b1ddae289d6aa3c76649d0b663c11cb3215371146bf7dce95c821935fea
+Status: Downloaded newer image for ghcr.io/astral-sh/uv@sha256:e1869b1ddae289d6aa3c76649d0b663c11cb3215371146bf7dce95c821935fea
+ghcr.io/astral-sh/uv@sha256:e1869b1ddae289d6aa3c76649d0b663c11cb3215371146bf7dce95c821935fea
+Collecting iniconfig==2.3.1 (from -r /tmp/commitkin-pins.txt (line 1))
+  Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Collecting packaging==26.3 (from -r /tmp/commitkin-pins.txt (line 2))
+  Downloading packaging-26.3-py3-none-any.whl (129 kB)
+Collecting pluggy==1.7.0 (from -r /tmp/commitkin-pins.txt (line 3))
+  Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Collecting pygments==2.21.0 (from -r /tmp/commitkin-pins.txt (line 4))
+  Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 169.5 MB/s  0:00:00
+Collecting pytest==9.0.2 (from -r /tmp/commitkin-pins.txt (line 5))
+  Downloading pytest-9.0.2-py3-none-any.whl (374 kB)
+Saved /opt/commitkin/wheels/iniconfig-2.3.1-py3-none-any.whl
+Saved /opt/commitkin/wheels/packaging-26.3-py3-none-any.whl
+Saved /opt/commitkin/wheels/pluggy-1.7.0-py3-none-any.whl
+Saved /opt/commitkin/wheels/pygments-2.21.0-py3-none-any.whl
+Saved /opt/commitkin/wheels/pytest-9.0.2-py3-none-any.whl
+Successfully downloaded iniconfig packaging pluggy pygments pytest
+Collecting setuptools
+  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting wheel
+  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting hatchling
+  Downloading hatchling-1.33.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting flit-core
+  Downloading flit_core-4.2.0-py3-none-any.whl.metadata (910 bytes)
+Collecting uv-build
+  Downloading uv_build-0.13.15-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.7 kB)
+Collecting packaging>=24.0 (from wheel)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pathspec>=0.10.1 (from hatchling)
+  Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+Collecting pluggy>=1.0.0 (from hatchling)
+  File was already downloaded /opt/commitkin/wheels/pluggy-1.7.0-py3-none-any.whl
+Collecting tomlkit>=0.11.1 (from hatchling)
+  Downloading tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+Collecting trove-classifiers (from hatchling)
+  Downloading trove_classifiers-2026.9.21.13-py3-none-any.whl.metadata (2.4 kB)
+Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 43.3 MB/s  0:00:00
+Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+Downloading hatchling-1.33.0-py3-none-any.whl (78 kB)
+Downloading flit_core-4.2.0-py3-none-any.whl (48 kB)
+Downloading uv_build-0.13.15-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 62.7 MB/s  0:00:00
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+Downloading tomlkit-0.15.3-py3-none-any.whl (55 kB)
+Downloading trove_classifiers-2026.9.21.13-py3-none-any.whl (14 kB)
+Saved /opt/commitkin/wheels/setuptools-84.2.1-py3-none-any.whl
+Saved /opt/commitkin/wheels/wheel-0.48.0-py3-none-any.whl
+Saved /opt/commitkin/wheels/hatchling-1.33.0-py3-none-any.whl
+Saved /opt/commitkin/wheels/flit_core-4.2.0-py3-none-any.whl
+Saved /opt/commitkin/wheels/uv_build-0.13.15-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Saved /opt/commitkin/wheels/packaging-26.4-py3-none-any.whl
+Saved /opt/commitkin/wheels/pathspec-1.1.1-py3-none-any.whl
+Saved /opt/commitkin/wheels/tomlkit-0.15.3-py3-none-any.whl
+Saved /opt/commitkin/wheels/trove_classifiers-2026.9.21.13-py3-none-any.whl
+Successfully downloaded setuptools wheel hatchling flit-core uv-build packaging pathspec pluggy tomlkit trove-classifiers
+sha256:f05e0fac6e1538bd2ac4f5b63b4885bc8542419406f63f4a4917f9a28a99775b
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /work/commitkin-demo-packaging-markers-145da78
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: packaging
+  Building wheel for packaging (pyproject.toml): started
+  Building wheel for packaging (pyproject.toml): finished with status 'done'
+  Created wheel for packaging: filename=packaging-26.3.dev0-py3-none-any.whl size=118669 sha256=1778046c118e811ba579c9342b65e7702c5c4c526908d414b9d5135106c901b0
+  Stored in directory: /root/.cache/pip/wheels/7f/21/00/0231324c3aad016c1d1753a5844c8c1c27491b167b28a4d1af
+Successfully built packaging
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /opt/commitkin/wheels/iniconfig-2.3.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 1))
+Processing /opt/commitkin/wheels/packaging-26.3-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 2))
+Processing /opt/commitkin/wheels/pluggy-1.7.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 3))
+Processing /opt/commitkin/wheels/pygments-2.21.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 4))
+Processing /opt/commitkin/wheels/pytest-9.0.2-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 5))
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.3 pluggy-1.7.0 pygments-2.21.0 pytest-9.0.2
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /tmp/tmpskae349m/packaging-26.3.dev0-py3-none-any.whl
+Installing collected packages: packaging
+  Attempting uninstall: packaging
+    Found existing installation: packaging 26.3
+    Uninstalling packaging-26.3:
+      Successfully uninstalled packaging-26.3
+Successfully installed packaging-26.3.dev0
+No broken requirements found.
+COMMITKIN_PACKAGE {"installed": "1778046c118e811ba579c9342b65e7702c5c4c526908d414b9d5135106c901b0", "artifact": "1778046c118e811ba579c9342b65e7702c5c4c526908d414b9d5135106c901b0", "dependencies": "415935be9b7da7d04dce31e871a3c66a199a4c21dbeaab41563137c1e6f987f8"}
+COMMITKIN_TEST_START
+============================= test session starts ==============================
+platform linux -- Python 3.14.2, pytest-9.0.2, pluggy-1.7.0 -- /tmp/commitkin-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /work/commitkin-demo-tox-min-req-d962895
+collecting ... collected 4 items
+
+tests/test_parsing_files.py::test_setup_cfg_parse PASSED                 [ 25%]
+tests/test_parsing_files.py::test_pyproject_toml_parse PASSED            [ 50%]
+tests/test_parsing_files.py::test_pyproject_toml_parse_dependencies_groups PASSED [ 75%]
+tests/test_parsing_files.py::test_parse_single_requirement PASSED        [100%]
+
+packaging 26.3.dev0 wheel sha256=1778046c118e811ba579c9342b65e7702c5c4c526908d414b9d5135106c901b0
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/__init__.py sha256=bf01887ad0f4a9fa9e3b9cd4601dc40a7b2970b5c808cde59e64c4aa1e797c91
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/requirements.py sha256=f75a381fab100e3ebd136bc90f04bae74d567746713bedf598c64e28e4346512
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/markers.py sha256=9bdfc7a54dcb2f9b78059b0e14f19c33f59d5a0222e406c0913547788607c17c
+/work/commitkin-demo-tox-min-req-d962895/tox_min_req/_parse_dependencies.py sha256=014d0f272160b78d338deaa963347854f111249d7586af3d7b65b2df6fb93720
+parser.Requirement is packaging.requirements.Requirement: True
+packaging.requirements.Marker is packaging.markers.Marker: True
+Other loaded packaging modules: []
+Entry-point plugins: []
+tests/test_parsing_files.py sha256=e3c106d2735b914a725638858be0201e6323e57fdeabb30ea4142ebd93e08cac
+tests/data/setup.cfg sha256=bbd09323704004f7c927c40c242662e2119b9cb8f3c720881c5dbd0a3c6c6e94
+tests/data/pyproject.toml sha256=c706394887c06e5d48795317b07fca176a815403e33e4be00d66b66df0a3bacd
+============================== 4 passed in 0.05s ===============================
+COMMITKIN_RESULTS {"passed": 4, "failures": []}
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /work/commitkin-demo-packaging-markers-a2afe18
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: packaging
+  Building wheel for packaging (pyproject.toml): started
+  Building wheel for packaging (pyproject.toml): finished with status 'done'
+  Created wheel for packaging: filename=packaging-26.3.dev0-py3-none-any.whl size=119008 sha256=a98b7e89afb56740c2c13e0b57f1f0f8a8e424638962505e6f6028d38f03617e
+  Stored in directory: /root/.cache/pip/wheels/9c/05/2e/0ccad1ff4d231d71dabebddb58afbe25766be9779a0b7396c9
+Successfully built packaging
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /opt/commitkin/wheels/iniconfig-2.3.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 1))
+Processing /opt/commitkin/wheels/packaging-26.3-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 2))
+Processing /opt/commitkin/wheels/pluggy-1.7.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 3))
+Processing /opt/commitkin/wheels/pygments-2.21.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 4))
+Processing /opt/commitkin/wheels/pytest-9.0.2-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 5))
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.3 pluggy-1.7.0 pygments-2.21.0 pytest-9.0.2
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /tmp/tmpmprvs9yq/packaging-26.3.dev0-py3-none-any.whl
+Installing collected packages: packaging
+  Attempting uninstall: packaging
+    Found existing installation: packaging 26.3
+    Uninstalling packaging-26.3:
+      Successfully uninstalled packaging-26.3
+Successfully installed packaging-26.3.dev0
+No broken requirements found.
+COMMITKIN_PACKAGE {"installed": "a98b7e89afb56740c2c13e0b57f1f0f8a8e424638962505e6f6028d38f03617e", "artifact": "a98b7e89afb56740c2c13e0b57f1f0f8a8e424638962505e6f6028d38f03617e", "dependencies": "415935be9b7da7d04dce31e871a3c66a199a4c21dbeaab41563137c1e6f987f8"}
+COMMITKIN_TEST_START
+============================= test session starts ==============================
+platform linux -- Python 3.14.2, pytest-9.0.2, pluggy-1.7.0 -- /tmp/commitkin-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /work/commitkin-demo-tox-min-req-d962895
+collecting ... collected 4 items
+
+tests/test_parsing_files.py::test_setup_cfg_parse FAILED                 [ 25%]
+tests/test_parsing_files.py::test_pyproject_toml_parse FAILED            [ 50%]
+tests/test_parsing_files.py::test_pyproject_toml_parse_dependencies_groups PASSED [ 75%]
+tests/test_parsing_files.py::test_parse_single_requirement PASSED        [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_setup_cfg_parse _____________________________
+
+data_dir = PosixPath('/work/commitkin-demo-tox-min-req-d962895/tests/data')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7feb410c75c0>
+
+    def test_setup_cfg_parse(data_dir: Path, monkeypatch: pytest.MonkeyPatch):
+        monkeypatch.setattr("sys.platform", "linux")
+        setup_file = data_dir / "setup.cfg"
+    
+        constrains = {
+            "pytest": "7.0.0",
+            "pytest-cov": "2.5",
+            "scipy": "1.2.0",
+        }
+    
+        assert parse_setup_cfg(
+            setup_file, python_version="3.7", python_full_version="3.7.1", extras=("tests",)
+        ) == {
+            "numpy": "1.16.0",
+            **constrains,
+        }
+        assert parse_setup_cfg(
+            setup_file, python_version="3.8", python_full_version="3.8.3", extras=("tests",)
+        ) == {
+            "numpy": "1.18.0",
+            **constrains,
+        }
+        monkeypatch.setattr("sys.platform", "win32")
+>       assert parse_setup_cfg(
+            setup_file, python_version="3.8", python_full_version="3.8.3", extras=("tests",)
+        ) == {
+            "numpy": "1.18.0",
+            "pandas": "0.25.0",
+            **constrains,
+        }
+E       AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+E         
+E         Common items:
+E         {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+E         Right contains 1 more item:
+E         {'pandas': '0.25.0'}
+E         
+E         Full diff:
+E           {
+E               'numpy': '1.18.0',
+E         -     'pandas': '0.25.0',
+E               'pytest': '7.0.0',
+E               'pytest-cov': '2.5',
+E               'scipy': '1.2.0',
+E           }
+
+tests/test_parsing_files.py:40: AssertionError
+__________________________ test_pyproject_toml_parse ___________________________
+
+data_dir = PosixPath('/work/commitkin-demo-tox-min-req-d962895/tests/data')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7feb410c7490>
+
+    def test_pyproject_toml_parse(data_dir: Path, monkeypatch: pytest.MonkeyPatch):
+        monkeypatch.setattr("sys.platform", "linux")
+        pyproject_file = data_dir / "pyproject.toml"
+    
+        constrains = {
+            "pytest": "7.0.0",
+            "pytest-cov": "2.5",
+            "scipy": "1.2.0",
+        }
+    
+        assert parse_pyproject_toml(
+            pyproject_file,
+            python_version="3.7",
+            python_full_version="3.7.1",
+            extras=("tests",),
+        ) == {
+            "numpy": "1.16.0",
+            **constrains,
+        }
+        assert parse_pyproject_toml(
+            pyproject_file,
+            python_version="3.8",
+            python_full_version="3.8.3",
+            extras=("tests",),
+        ) == {
+            "numpy": "1.18.0",
+            **constrains,
+        }
+        monkeypatch.setattr("sys.platform", "win32")
+>       assert parse_pyproject_toml(
+            pyproject_file,
+            python_version="3.8",
+            python_full_version="3.8.3",
+            extras=("tests",),
+        ) == {
+            "numpy": "1.18.0",
+            "pandas": "0.25.0",
+            **constrains,
+        }
+E       AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+E         
+E         Common items:
+E         {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+E         Right contains 1 more item:
+E         {'pandas': '0.25.0'}
+E         
+E         Full diff:
+E           {
+E               'numpy': '1.18.0',
+E         -     'pandas': '0.25.0',
+E               'pytest': '7.0.0',
+E               'pytest-cov': '2.5',
+E               'scipy': '1.2.0',
+E           }
+
+tests/test_parsing_files.py:78: AssertionError
+packaging 26.3.dev0 wheel sha256=a98b7e89afb56740c2c13e0b57f1f0f8a8e424638962505e6f6028d38f03617e
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/__init__.py sha256=bf01887ad0f4a9fa9e3b9cd4601dc40a7b2970b5c808cde59e64c4aa1e797c91
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/requirements.py sha256=f75a381fab100e3ebd136bc90f04bae74d567746713bedf598c64e28e4346512
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/markers.py sha256=9056d5d4882a3ba14a7624ba64c3a33aadb00c563dce4d15343dc229fbef5f8a
+/work/commitkin-demo-tox-min-req-d962895/tox_min_req/_parse_dependencies.py sha256=014d0f272160b78d338deaa963347854f111249d7586af3d7b65b2df6fb93720
+parser.Requirement is packaging.requirements.Requirement: True
+packaging.requirements.Marker is packaging.markers.Marker: True
+Other loaded packaging modules: []
+Entry-point plugins: []
+tests/test_parsing_files.py sha256=e3c106d2735b914a725638858be0201e6323e57fdeabb30ea4142ebd93e08cac
+tests/data/setup.cfg sha256=bbd09323704004f7c927c40c242662e2119b9cb8f3c720881c5dbd0a3c6c6e94
+tests/data/pyproject.toml sha256=c706394887c06e5d48795317b07fca176a815403e33e4be00d66b66df0a3bacd
+=========================== short test summary info ============================
+FAILED tests/test_parsing_files.py::test_setup_cfg_parse - AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+  
+  Common items:
+  {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+  Right contains 1 more item:
+  {'pandas': '0.25.0'}
+  
+  Full diff:
+    {
+        'numpy': '1.18.0',
+  -     'pandas': '0.25.0',
+        'pytest': '7.0.0',
+        'pytest-cov': '2.5',
+        'scipy': '1.2.0',
+    }
+FAILED tests/test_parsing_files.py::test_pyproject_toml_parse - AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+  
+  Common items:
+  {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+  Right contains 1 more item:
+  {'pandas': '0.25.0'}
+  
+  Full diff:
+    {
+        'numpy': '1.18.0',
+  -     'pandas': '0.25.0',
+        'pytest': '7.0.0',
+        'pytest-cov': '2.5',
+        'scipy': '1.2.0',
+    }
+========================= 2 failed, 2 passed in 0.07s ==========================
+COMMITKIN_RESULTS {"passed": 2, "failures": ["tests/test_parsing_files.py::test_setup_cfg_parse call AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}\n  \n  Common items:\n  {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}\n  Right contains 1 more item:\n  {'pandas': '0.25.0'}\n  \n  Full diff:\n    {\n        'numpy': '1.18.0',\n  -     'pandas': '0.25.0',\n        'pytest': '7.0.0',\n        'pytest-cov': '2.5',\n        'scipy': '1.2.0',\n    }", "tests/test_parsing_files.py::test_pyproject_toml_parse call AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}\n  \n  Common items:\n  {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}\n  Right contains 1 more item:\n  {'pandas': '0.25.0'}\n  \n  Full diff:\n    {\n        'numpy': '1.18.0',\n  -     'pandas': '0.25.0',\n        'pytest': '7.0.0',\n        'pytest-cov': '2.5',\n        'scipy': '1.2.0',\n    }"]}
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /opt/commitkin/wheels/iniconfig-2.3.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 1))
+Processing /opt/commitkin/wheels/packaging-26.3-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 2))
+Processing /opt/commitkin/wheels/pluggy-1.7.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 3))
+Processing /opt/commitkin/wheels/pygments-2.21.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 4))
+Processing /opt/commitkin/wheels/pytest-9.0.2-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 5))
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.3 pluggy-1.7.0 pygments-2.21.0 pytest-9.0.2
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /tmp/tmp2ggprh22/packaging-26.3.dev0-py3-none-any.whl
+Installing collected packages: packaging
+  Attempting uninstall: packaging
+    Found existing installation: packaging 26.3
+    Uninstalling packaging-26.3:
+      Successfully uninstalled packaging-26.3
+Successfully installed packaging-26.3.dev0
+No broken requirements found.
+COMMITKIN_PACKAGE {"installed": "a98b7e89afb56740c2c13e0b57f1f0f8a8e424638962505e6f6028d38f03617e", "artifact": "a98b7e89afb56740c2c13e0b57f1f0f8a8e424638962505e6f6028d38f03617e", "dependencies": "415935be9b7da7d04dce31e871a3c66a199a4c21dbeaab41563137c1e6f987f8"}
+COMMITKIN_TEST_START
+============================= test session starts ==============================
+platform linux -- Python 3.14.2, pytest-9.0.2, pluggy-1.7.0 -- /tmp/commitkin-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /work/commitkin-demo-tox-min-req-d962895
+collecting ... collected 4 items
+
+tests/test_parsing_files.py::test_setup_cfg_parse FAILED                 [ 25%]
+tests/test_parsing_files.py::test_pyproject_toml_parse FAILED            [ 50%]
+tests/test_parsing_files.py::test_pyproject_toml_parse_dependencies_groups PASSED [ 75%]
+tests/test_parsing_files.py::test_parse_single_requirement PASSED        [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_setup_cfg_parse _____________________________
+
+data_dir = PosixPath('/work/commitkin-demo-tox-min-req-d962895/tests/data')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x711edf98f5c0>
+
+    def test_setup_cfg_parse(data_dir: Path, monkeypatch: pytest.MonkeyPatch):
+        monkeypatch.setattr("sys.platform", "linux")
+        setup_file = data_dir / "setup.cfg"
+    
+        constrains = {
+            "pytest": "7.0.0",
+            "pytest-cov": "2.5",
+            "scipy": "1.2.0",
+        }
+    
+        assert parse_setup_cfg(
+            setup_file, python_version="3.7", python_full_version="3.7.1", extras=("tests",)
+        ) == {
+            "numpy": "1.16.0",
+            **constrains,
+        }
+        assert parse_setup_cfg(
+            setup_file, python_version="3.8", python_full_version="3.8.3", extras=("tests",)
+        ) == {
+            "numpy": "1.18.0",
+            **constrains,
+        }
+        monkeypatch.setattr("sys.platform", "win32")
+>       assert parse_setup_cfg(
+            setup_file, python_version="3.8", python_full_version="3.8.3", extras=("tests",)
+        ) == {
+            "numpy": "1.18.0",
+            "pandas": "0.25.0",
+            **constrains,
+        }
+E       AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+E         
+E         Common items:
+E         {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+E         Right contains 1 more item:
+E         {'pandas': '0.25.0'}
+E         
+E         Full diff:
+E           {
+E               'numpy': '1.18.0',
+E         -     'pandas': '0.25.0',
+E               'pytest': '7.0.0',
+E               'pytest-cov': '2.5',
+E               'scipy': '1.2.0',
+E           }
+
+tests/test_parsing_files.py:40: AssertionError
+__________________________ test_pyproject_toml_parse ___________________________
+
+data_dir = PosixPath('/work/commitkin-demo-tox-min-req-d962895/tests/data')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x711edf98f490>
+
+    def test_pyproject_toml_parse(data_dir: Path, monkeypatch: pytest.MonkeyPatch):
+        monkeypatch.setattr("sys.platform", "linux")
+        pyproject_file = data_dir / "pyproject.toml"
+    
+        constrains = {
+            "pytest": "7.0.0",
+            "pytest-cov": "2.5",
+            "scipy": "1.2.0",
+        }
+    
+        assert parse_pyproject_toml(
+            pyproject_file,
+            python_version="3.7",
+            python_full_version="3.7.1",
+            extras=("tests",),
+        ) == {
+            "numpy": "1.16.0",
+            **constrains,
+        }
+        assert parse_pyproject_toml(
+            pyproject_file,
+            python_version="3.8",
+            python_full_version="3.8.3",
+            extras=("tests",),
+        ) == {
+            "numpy": "1.18.0",
+            **constrains,
+        }
+        monkeypatch.setattr("sys.platform", "win32")
+>       assert parse_pyproject_toml(
+            pyproject_file,
+            python_version="3.8",
+            python_full_version="3.8.3",
+            extras=("tests",),
+        ) == {
+            "numpy": "1.18.0",
+            "pandas": "0.25.0",
+            **constrains,
+        }
+E       AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+E         
+E         Common items:
+E         {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+E         Right contains 1 more item:
+E         {'pandas': '0.25.0'}
+E         
+E         Full diff:
+E           {
+E               'numpy': '1.18.0',
+E         -     'pandas': '0.25.0',
+E               'pytest': '7.0.0',
+E               'pytest-cov': '2.5',
+E               'scipy': '1.2.0',
+E           }
+
+tests/test_parsing_files.py:78: AssertionError
+packaging 26.3.dev0 wheel sha256=a98b7e89afb56740c2c13e0b57f1f0f8a8e424638962505e6f6028d38f03617e
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/__init__.py sha256=bf01887ad0f4a9fa9e3b9cd4601dc40a7b2970b5c808cde59e64c4aa1e797c91
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/requirements.py sha256=f75a381fab100e3ebd136bc90f04bae74d567746713bedf598c64e28e4346512
+/tmp/commitkin-venv/lib/python3.14/site-packages/packaging/markers.py sha256=9056d5d4882a3ba14a7624ba64c3a33aadb00c563dce4d15343dc229fbef5f8a
+/work/commitkin-demo-tox-min-req-d962895/tox_min_req/_parse_dependencies.py sha256=014d0f272160b78d338deaa963347854f111249d7586af3d7b65b2df6fb93720
+parser.Requirement is packaging.requirements.Requirement: True
+packaging.requirements.Marker is packaging.markers.Marker: True
+Other loaded packaging modules: []
+Entry-point plugins: []
+tests/test_parsing_files.py sha256=e3c106d2735b914a725638858be0201e6323e57fdeabb30ea4142ebd93e08cac
+tests/data/setup.cfg sha256=bbd09323704004f7c927c40c242662e2119b9cb8f3c720881c5dbd0a3c6c6e94
+tests/data/pyproject.toml sha256=c706394887c06e5d48795317b07fca176a815403e33e4be00d66b66df0a3bacd
+=========================== short test summary info ============================
+FAILED tests/test_parsing_files.py::test_setup_cfg_parse - AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+  
+  Common items:
+  {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+  Right contains 1 more item:
+  {'pandas': '0.25.0'}
+  
+  Full diff:
+    {
+        'numpy': '1.18.0',
+  -     'pandas': '0.25.0',
+        'pytest': '7.0.0',
+        'pytest-cov': '2.5',
+        'scipy': '1.2.0',
+    }
+FAILED tests/test_parsing_files.py::test_pyproject_toml_parse - AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+  
+  Common items:
+  {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}
+  Right contains 1 more item:
+  {'pandas': '0.25.0'}
+  
+  Full diff:
+    {
+        'numpy': '1.18.0',
+  -     'pandas': '0.25.0',
+        'pytest': '7.0.0',
+        'pytest-cov': '2.5',
+        'scipy': '1.2.0',
+    }
+========================= 2 failed, 2 passed in 0.07s ==========================
+COMMITKIN_RESULTS {"passed": 2, "failures": ["tests/test_parsing_files.py::test_setup_cfg_parse call AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}\n  \n  Common items:\n  {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}\n  Right contains 1 more item:\n  {'pandas': '0.25.0'}\n  \n  Full diff:\n    {\n        'numpy': '1.18.0',\n  -     'pandas': '0.25.0',\n        'pytest': '7.0.0',\n        'pytest-cov': '2.5',\n        'scipy': '1.2.0',\n    }", "tests/test_parsing_files.py::test_pyproject_toml_parse call AssertionError: assert {'numpy': '1.18.0', 'scipy': '1.2.0', 'pytest': '7.0.0', 'pytest-cov': '2.5'} == {'numpy': '1.18.0', 'pandas': '0.25.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}\n  \n  Common items:\n  {'numpy': '1.18.0', 'pytest': '7.0.0', 'pytest-cov': '2.5', 'scipy': '1.2.0'}\n  Right contains 1 more item:\n  {'pandas': '0.25.0'}\n  \n  Full diff:\n    {\n        'numpy': '1.18.0',\n  -     'pandas': '0.25.0',\n        'pytest': '7.0.0',\n        'pytest-cov': '2.5',\n        'scipy': '1.2.0',\n    }"]}
