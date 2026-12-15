@@ -7,11 +7,12 @@ import sys
 from pathlib import Path
 
 
-# Re-enter the same runner before collection with reproducible set iteration.
-# Otherwise identical missing-pandas failures can print different key orders.
-if sys.argv == ["/suite.py", "run-tests"] and os.environ.get("PYTHONHASHSEED") != "42":
-    os.environ["PYTHONHASHSEED"] = "42"
-    os.execv(sys.executable, [sys.executable, *sys.argv])
+def pytest_sessionstart(session):
+    # Re-enter the same runner before collection with reproducible set iteration.
+    # Otherwise identical missing-pandas failures can print different key orders.
+    if sys.argv == ["/suite.py", "run-tests"] and os.environ.get("PYTHONHASHSEED") != "42":
+        os.environ["PYTHONHASHSEED"] = "42"
+        os.execv(sys.executable, [sys.executable, *sys.argv])
 
 
 def pytest_terminal_summary(terminalreporter):
